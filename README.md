@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-Setup-1.0.0.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=6c5ce7&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
-  <a href="https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-1.0.0-linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=6c5ce7&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-Setup-1.4.0.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=6c5ce7&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
+  <a href="https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-1.4.0-linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=6c5ce7&logo=linux&logoColor=white" alt="Download for Linux"></a>
 </p>
 
 <p align="center">
@@ -45,7 +45,8 @@ Socialite puts WhatsApp, Telegram, Discord, Instagram, Slack and everything else
 - **Stay logged in.** Close the app, open it again and you're still in, like a native app.
 - **Notifications from your system**, with on/off switches for each profile and each service, and a *Do not disturb* schedule.
 - **Unread counts** in the sidebar and on the app icon.
-- **Jump anywhere** with <kbd>Ctrl</kbd>+<kbd>K</kbd>.
+- **Search everything** with <kbd>Ctrl</kbd>+<kbd>K</kbd>: networks, tabs, bookmarks, history, settings and the web.
+- **A built-in browser** with tabs, private tabs, bookmarks, history and downloads, separate for each profile.
 - **Six languages.** <img src="https://flagcdn.com/20x15/es.png" width="20" height="15" alt=""> Español · <img src="https://flagcdn.com/20x15/gb.png" width="20" height="15" alt=""> English · <img src="https://flagcdn.com/20x15/br.png" width="20" height="15" alt=""> Português · <img src="https://flagcdn.com/20x15/fr.png" width="20" height="15" alt=""> Français · <img src="https://flagcdn.com/20x15/de.png" width="20" height="15" alt=""> Deutsch · <img src="https://flagcdn.com/20x15/it.png" width="20" height="15" alt=""> Italiano. It follows your system language, or you can pick one in *Settings → General*.
 - **Dark mode for every site**, even the ones that don't have one.
 - **Light on memory.** Services you don't use stay asleep until you open them. The ones you need notifications from can stay always on.
@@ -62,14 +63,16 @@ Socialite puts WhatsApp, Telegram, Discord, Instagram, Slack and everything else
 
 | System | Download | Notes |
 |---|---|---|
-| **Windows** | [Installer (.exe)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-Setup-1.0.0.exe) | Windows 10 or 11. |
-| **Linux** | [AppImage](https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-1.0.0-linux-x86_64.AppImage) | Any distribution. Make it executable (`chmod +x`) and open it. |
-| **Arch, CachyOS, Manjaro** | [Package (.pacman)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-1.0.0-linux-x64.pacman) | Install it with `sudo pacman -U` followed by the file name. |
-| **Debian, Ubuntu, Mint** | [Package (.deb)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.0.0/Socialite-1.0.0-linux-amd64.deb) | Double-click it or install it with `sudo apt install ./` followed by the file name. |
+| **Windows** | [Installer (.exe)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-Setup-1.4.0.exe) | Windows 10 or 11. |
+| **Linux** | [AppImage](https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-1.4.0-linux-x86_64.AppImage) | Any distribution. Make it executable (`chmod +x`) and open it. |
+| **Arch, CachyOS, Manjaro** | [Package (.pacman)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-1.4.0-linux-x64.pacman) | Install it with `sudo pacman -U` followed by the file name. |
+| **Debian, Ubuntu, Mint** | [Package (.deb)](https://github.com/Amariless/Socialite-Releases/releases/download/v1.4.0/Socialite-1.4.0-linux-amd64.deb) | Double-click it or install it with `sudo apt install ./` followed by the file name. |
 
 There's no macOS version yet. Older versions and release notes are on the [Releases](https://github.com/Amariless/Socialite-Releases/releases) page.
 
-Socialite updates itself from this repository. You can also check for a new version in *Settings → About*.
+When a new version is out, Socialite tells you when you open it and updates from this repository. You can also check in *Settings → About*, or run `socialite --update` in a terminal on Linux. The `.pacman` and `.deb` packages ask for your password to install.
+
+If you installed version 1.0.0 or older from the `.pacman` package, download the new one and install it once by hand: those versions can't update themselves.
 
 ## Feedback
 
